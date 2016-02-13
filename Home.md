@@ -27,10 +27,12 @@ $ ./Visio: error while loading shared libraries: libtiff.so.3: cannot
 open shared object file: No such file or directory
 と怒られますので、libtiff.so.* を適当に探し
 シンボリックリンクを作成します。
+> 
 $ find . -name libtiff.so.*
 $ ./usr/lib/x86_64-linux-gnu/libtiff.so.5
 $ ln -s /usr/lib/x86_64-linux-gnu/libtiff.so.5
 /usr/lib/x86_64-linux-gnu/libtiff.so.3
+> 
 
 6. Visio 実行
 $ ./Visio
